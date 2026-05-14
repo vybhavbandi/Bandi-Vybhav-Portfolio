@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
   Terminal, 
@@ -160,8 +160,8 @@ export default function App() {
               </div>
 
               <div className="flex gap-4 pt-3 border-t border-terminal-border/30">
-                <a href="#" className="opacity-50 hover:opacity-100 hover:text-terminal-cyan transition-all"><Github className="w-4 h-4" /></a>
-                <a href="#" className="opacity-50 hover:opacity-100 hover:text-terminal-cyan transition-all"><Linkedin className="w-4 h-4" /></a>
+                <a href="https://github.com/vybhavbandi" target="_blank" rel="noopener noreferrer" className="opacity-50 hover:opacity-100 hover:text-terminal-cyan transition-all"><Github className="w-4 h-4" /></a>
+                <a href="https://www.linkedin.com/in/vybhav-bandi-002481286/" target="_blank" rel="noopener noreferrer" className="opacity-50 hover:opacity-100 hover:text-terminal-cyan transition-all"><Linkedin className="w-4 h-4" /></a>
               </div>
             </motion.section>
 
@@ -277,8 +277,8 @@ export default function App() {
             </div>
           </div>
           <div className="flex gap-2">
-            <div className="text-[9px] bg-terminal-border px-2 py-1 text-white hover:bg-terminal-cyan hover:text-black cursor-pointer transition-all uppercase tracking-tighter">GITHUB.EXE</div>
-            <div className="text-[9px] bg-terminal-border px-2 py-1 text-white hover:bg-terminal-cyan hover:text-black cursor-pointer transition-all uppercase tracking-tighter">LINKEDIN.COM</div>
+            <a href="https://github.com/vybhavbandi" target="_blank" rel="noopener noreferrer" className="text-[9px] bg-terminal-border px-2 py-1 text-white hover:bg-terminal-cyan hover:text-black cursor-pointer transition-all uppercase tracking-tighter">GITHUB.EXE</a>
+            <a href="https://www.linkedin.com/in/vybhav-bandi-002481286/" target="_blank" rel="noopener noreferrer" className="text-[9px] bg-terminal-border px-2 py-1 text-white hover:bg-terminal-cyan hover:text-black cursor-pointer transition-all uppercase tracking-tighter">LINKEDIN.COM</a>
           </div>
         </footer>
       </div>
